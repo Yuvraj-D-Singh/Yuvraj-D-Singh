@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently a Student in JSS Academy of Technical Education<br>I'm Actively seeking for internship and job opportunities<br>I'm looking for help with setting up Production Pipelines<br>I'm currently learning Cloud and Agentic AI<br>I'm 4 star on CodeChef<br>
+I'm  a Full Stack Developer| Python Developer <br>I'm Actively seeking for internship and job opportunities<br>I'm looking for help with setting up Production Pipelines<br>I'm currently learning Cloud and Agentic AI<br>I'm 4 star on CodeChef<br>
 
 
 ## 🌐 Socials:
